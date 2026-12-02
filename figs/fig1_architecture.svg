@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="600" viewBox="0 0 1420 600">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="34" y="25" width="17" height="17" rx="4" ry="4" fill="#C7A6EA" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<text x="58" y="38" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">enrollment embedding</text>
+<rect x="309" y="25" width="17" height="17" rx="4" ry="4" fill="#9DB6F2" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<text x="333" y="38" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">mixture embedding</text>
+<rect x="584" y="25" width="17" height="17" rx="4" ry="4" fill="#F3A5C6" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<text x="608" y="38" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">speaker embedding</text>
+<rect x="34" y="61" width="17" height="17" rx="4" ry="4" fill="#F7C48C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<text x="58" y="74" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">text</text>
+<rect x="309" y="61" width="17" height="17" rx="4" ry="4" fill="#EF8B8B" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<text x="333" y="74" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">&lt;eoc&gt;</text>
+<rect x="34" y="97" width="17" height="17" rx="4" ry="4" fill="#D3EBD3" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<text x="58" y="110" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">enrollment codec embedding</text>
+<rect x="309" y="97" width="17" height="17" rx="4" ry="4" fill="#8CCB8C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<text x="333" y="110" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">mixture codec embedding</text>
+<rect x="586" y="97.0" width="14" height="8.68" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="586" y="105.68" width="14" height="8.68" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="586" y="114.36" width="14" height="8.68" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<text x="608" y="110" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">output codec tokens</text>
+<g transform="translate(42,142) scale(0.85)"><path d="M0,-11 C5,-5 9,-1 7,5 C6,9 3,11 0,11 C-4,11 -7,8 -7,4 C-7,0 -4,-2 -3,-6 C-1,-3 0,-1 1,1 C3,-2 2,-6 0,-11 Z" fill="#F26B21"/><path d="M0,3 C2,5 3,7 2,9 C1,10 -1,10 -2,9 C-3,7 -2,5 0,3 Z" fill="#FFD24A"/></g>
+<text x="58" y="146" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">trainable</text>
+<text x="317" y="145.95" font-family="DejaVu Sans" font-size="17" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3A9AD9" xml:space="preserve">❄</text>
+<text x="333" y="146" font-family="DejaVu Sans" font-size="19.575" text-anchor="start" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">frozen</text>
+<line x1="50" y1="556.2061609722764" x2="50" y2="563.7938390277236" stroke="#333" stroke-width="2"/>
+<line x1="54" y1="549.5544757245243" x2="54" y2="570.4455242754757" stroke="#333" stroke-width="2"/>
+<line x1="58" y1="548.7644532297938" x2="58" y2="571.2355467702062" stroke="#333" stroke-width="2"/>
+<line x1="62" y1="556.5057080612422" x2="62" y2="563.4942919387578" stroke="#333" stroke-width="2"/>
+<line x1="66" y1="551.4143499607112" x2="66" y2="568.5856500392888" stroke="#333" stroke-width="2"/>
+<line x1="70" y1="551.0297291934061" x2="70" y2="568.9702708065939" stroke="#333" stroke-width="2"/>
+<line x1="74" y1="556.1266418042303" x2="74" y2="563.8733581957697" stroke="#333" stroke-width="2"/>
+<line x1="78" y1="557.8834212320406" x2="78" y2="562.1165787679594" stroke="#333" stroke-width="2"/>
+<line x1="82" y1="553.8386821321172" x2="82" y2="566.1613178678828" stroke="#333" stroke-width="2"/>
+<line x1="86" y1="551.3525024932892" x2="86" y2="568.6474975067108" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="556.7900690163807" x2="90" y2="563.2099309836193" stroke="#333" stroke-width="2"/>
+<line x1="94" y1="550.3233316409932" x2="94" y2="569.6766683590068" stroke="#333" stroke-width="2"/>
+<line x1="98" y1="547.6447001937559" x2="98" y2="572.3552998062441" stroke="#333" stroke-width="2"/>
+<line x1="102" y1="553.5060385514528" x2="102" y2="566.4939614485472" stroke="#333" stroke-width="2"/>
+<line x1="106" y1="556.3050478294796" x2="106" y2="563.6949521705204" stroke="#333" stroke-width="2"/>
+<line x1="110" y1="556.6652675999992" x2="110" y2="563.3347324000008" stroke="#333" stroke-width="2"/>
+<text x="83" y="592" font-family="DejaVu Sans" font-size="20.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">Enrollment</text>
+<line x1="196" y1="550.0880557003773" x2="196" y2="569.9119442996227" stroke="#333" stroke-width="2"/>
+<line x1="200" y1="552.6144536398987" x2="200" y2="567.3855463601013" stroke="#333" stroke-width="2"/>
+<line x1="204" y1="557.520650970658" x2="204" y2="562.479349029342" stroke="#333" stroke-width="2"/>
+<line x1="208" y1="556.9167673156236" x2="208" y2="563.0832326843764" stroke="#333" stroke-width="2"/>
+<line x1="212" y1="552.3843339841003" x2="212" y2="567.6156660158997" stroke="#333" stroke-width="2"/>
+<line x1="216" y1="552.5496449670586" x2="216" y2="567.4503550329414" stroke="#333" stroke-width="2"/>
+<line x1="220" y1="555.7738119679275" x2="220" y2="564.2261880320725" stroke="#333" stroke-width="2"/>
+<line x1="224" y1="548.1491692436857" x2="224" y2="571.8508307563143" stroke="#333" stroke-width="2"/>
+<line x1="228" y1="549.0631105488003" x2="228" y2="570.9368894511997" stroke="#333" stroke-width="2"/>
+<line x1="232" y1="556.3654373095122" x2="232" y2="563.6345626904878" stroke="#333" stroke-width="2"/>
+<line x1="236" y1="555.4676224091206" x2="236" y2="564.5323775908794" stroke="#333" stroke-width="2"/>
+<line x1="240" y1="557.9043080041157" x2="240" y2="562.0956919958843" stroke="#333" stroke-width="2"/>
+<line x1="244" y1="555.6641952127927" x2="244" y2="564.3358047872073" stroke="#333" stroke-width="2"/>
+<line x1="248" y1="556.3501058309402" x2="248" y2="563.6498941690598" stroke="#333" stroke-width="2"/>
+<line x1="252" y1="549.1428107168581" x2="252" y2="570.8571892831419" stroke="#333" stroke-width="2"/>
+<line x1="256" y1="548.215961808557" x2="256" y2="571.784038191443" stroke="#333" stroke-width="2"/>
+<line x1="260" y1="555.8487842386439" x2="260" y2="564.1512157613561" stroke="#333" stroke-width="2"/>
+<line x1="264" y1="552.3776382972296" x2="264" y2="567.6223617027704" stroke="#333" stroke-width="2"/>
+<line x1="268" y1="552.137061681403" x2="268" y2="567.862938318597" stroke="#333" stroke-width="2"/>
+<line x1="272" y1="556.7564361041354" x2="272" y2="563.2435638958646" stroke="#333" stroke-width="2"/>
+<line x1="276" y1="557.5725942557115" x2="276" y2="562.4274057442885" stroke="#333" stroke-width="2"/>
+<line x1="280" y1="552.8182596571382" x2="280" y2="567.1817403428618" stroke="#333" stroke-width="2"/>
+<line x1="284" y1="550.279109959988" x2="284" y2="569.720890040012" stroke="#333" stroke-width="2"/>
+<line x1="288" y1="556.0356709582715" x2="288" y2="563.9643290417285" stroke="#333" stroke-width="2"/>
+<line x1="292" y1="550.8824865513584" x2="292" y2="569.1175134486416" stroke="#333" stroke-width="2"/>
+<line x1="324" y1="549.7365063060674" x2="324" y2="570.2634936939326" stroke="#333" stroke-width="2"/>
+<line x1="328" y1="556.5064051009235" x2="328" y2="563.4935948990765" stroke="#333" stroke-width="2"/>
+<line x1="332" y1="550.646196497975" x2="332" y2="569.353803502025" stroke="#333" stroke-width="2"/>
+<line x1="336" y1="548.9501976077537" x2="336" y2="571.0498023922463" stroke="#333" stroke-width="2"/>
+<line x1="340" y1="554.5981281769907" x2="340" y2="565.4018718230093" stroke="#333" stroke-width="2"/>
+<line x1="344" y1="557.2545073038489" x2="344" y2="562.7454926961511" stroke="#333" stroke-width="2"/>
+<line x1="348" y1="556.6363492558849" x2="348" y2="563.3636507441151" stroke="#333" stroke-width="2"/>
+<line x1="352" y1="553.466262431909" x2="352" y2="566.533737568091" stroke="#333" stroke-width="2"/>
+<line x1="356" y1="556.9928598301636" x2="356" y2="563.0071401698364" stroke="#333" stroke-width="2"/>
+<line x1="360" y1="550.7187228811957" x2="360" y2="569.2812771188043" stroke="#333" stroke-width="2"/>
+<line x1="364" y1="547.0718283482527" x2="364" y2="572.9281716517473" stroke="#333" stroke-width="2"/>
+<line x1="368" y1="552.6265929739783" x2="368" y2="567.3734070260217" stroke="#333" stroke-width="2"/>
+<line x1="372" y1="555.4928560917009" x2="372" y2="564.5071439082991" stroke="#333" stroke-width="2"/>
+<line x1="376" y1="553.8477200203131" x2="376" y2="566.1522799796869" stroke="#333" stroke-width="2"/>
+<line x1="380" y1="557.6316672865386" x2="380" y2="562.3683327134614" stroke="#333" stroke-width="2"/>
+<line x1="384" y1="557.6695555709771" x2="384" y2="562.3304444290229" stroke="#333" stroke-width="2"/>
+<line x1="388" y1="553.0118812924559" x2="388" y2="566.9881187075441" stroke="#333" stroke-width="2"/>
+<line x1="392" y1="548.4533600535551" x2="392" y2="571.5466399464449" stroke="#333" stroke-width="2"/>
+<line x1="396" y1="552.3314501852934" x2="396" y2="567.6685498147066" stroke="#333" stroke-width="2"/>
+<line x1="400" y1="554.3601337834767" x2="400" y2="565.6398662165233" stroke="#333" stroke-width="2"/>
+<line x1="404" y1="549.4203166066412" x2="404" y2="570.5796833933588" stroke="#333" stroke-width="2"/>
+<line x1="408" y1="552.8575825276619" x2="408" y2="567.1424174723381" stroke="#333" stroke-width="2"/>
+<line x1="412" y1="557.8242565326179" x2="412" y2="562.1757434673821" stroke="#333" stroke-width="2"/>
+<line x1="416" y1="556.9056819863663" x2="416" y2="563.0943180136337" stroke="#333" stroke-width="2"/>
+<line x1="420" y1="552.6723330517009" x2="420" y2="567.3276669482991" stroke="#333" stroke-width="2"/>
+<line x1="310" y1="543" x2="310" y2="577" stroke="#999" stroke-width="1.6" stroke-dasharray="4,3"/>
+<line x1="452" y1="558.0118232178658" x2="452" y2="561.9881767821342" stroke="#333" stroke-width="2"/>
+<line x1="456" y1="555.6842140672744" x2="456" y2="564.3157859327256" stroke="#333" stroke-width="2"/>
+<line x1="460" y1="551.4212929694917" x2="460" y2="568.5787070305083" stroke="#333" stroke-width="2"/>
+<line x1="464" y1="553.6571931803452" x2="464" y2="566.3428068196548" stroke="#333" stroke-width="2"/>
+<line x1="468" y1="553.6439446954165" x2="468" y2="566.3560553045835" stroke="#333" stroke-width="2"/>
+<line x1="472" y1="547.5593084441755" x2="472" y2="572.4406915558245" stroke="#333" stroke-width="2"/>
+<line x1="476" y1="550.602770854143" x2="476" y2="569.397229145857" stroke="#333" stroke-width="2"/>
+<line x1="480" y1="557.8876556527395" x2="480" y2="562.1123443472605" stroke="#333" stroke-width="2"/>
+<line x1="484" y1="555.8300603317593" x2="484" y2="564.1699396682407" stroke="#333" stroke-width="2"/>
+<line x1="488" y1="556.9136062703536" x2="488" y2="563.0863937296464" stroke="#333" stroke-width="2"/>
+<line x1="492" y1="555.7766851070054" x2="492" y2="564.2233148929946" stroke="#333" stroke-width="2"/>
+<line x1="496" y1="554.5766013446091" x2="496" y2="565.4233986553909" stroke="#333" stroke-width="2"/>
+<line x1="500" y1="547.9811820819045" x2="500" y2="572.0188179180955" stroke="#333" stroke-width="2"/>
+<line x1="504" y1="549.340720939707" x2="504" y2="570.659279060293" stroke="#333" stroke-width="2"/>
+<line x1="508" y1="557.9684290930896" x2="508" y2="562.0315709069104" stroke="#333" stroke-width="2"/>
+<line x1="512" y1="551.782905221683" x2="512" y2="568.217094778317" stroke="#333" stroke-width="2"/>
+<line x1="516" y1="553.3960440435899" x2="516" y2="566.6039559564101" stroke="#333" stroke-width="2"/>
+<line x1="520" y1="557.6836285032426" x2="520" y2="562.3163714967574" stroke="#333" stroke-width="2"/>
+<line x1="524" y1="556.6576226518307" x2="524" y2="563.3423773481693" stroke="#333" stroke-width="2"/>
+<line x1="528" y1="551.408000620457" x2="528" y2="568.591999379543" stroke="#333" stroke-width="2"/>
+<line x1="532" y1="550.6658259678021" x2="532" y2="569.3341740321979" stroke="#333" stroke-width="2"/>
+<line x1="536" y1="557.9535564502654" x2="536" y2="562.0464435497346" stroke="#333" stroke-width="2"/>
+<line x1="540" y1="549.5124631837808" x2="540" y2="570.4875368162192" stroke="#333" stroke-width="2"/>
+<line x1="544" y1="549.0258066304868" x2="544" y2="570.9741933695132" stroke="#333" stroke-width="2"/>
+<line x1="548" y1="555.327571540271" x2="548" y2="564.672428459729" stroke="#333" stroke-width="2"/>
+<line x1="438" y1="543" x2="438" y2="577" stroke="#999" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="384" y="592" font-family="DejaVu Sans" font-size="20.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">Mixture (chunks)</text>
+<rect x="30" y="466" width="560" height="48" rx="12" ry="12" fill="#E4ECFF" stroke="#777" stroke-width="1.6" fill-opacity="1"/>
+<text x="310.0" y="495.95" font-family="DejaVu Sans" font-size="24.65" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">Audio Encoder</text>
+<g transform="translate(575,481) scale(0.8)"><path d="M0,-11 C5,-5 9,-1 7,5 C6,9 3,11 0,11 C-4,11 -7,8 -7,4 C-7,0 -4,-2 -3,-6 C-1,-3 0,-1 1,1 C3,-2 2,-6 0,-11 Z" fill="#F26B21"/><path d="M0,3 C2,5 3,7 2,9 C1,10 -1,10 -2,9 C-3,7 -2,5 0,3 Z" fill="#FFD24A"/></g>
+<line x1="83" y1="544" x2="83" y2="516" stroke="#333" stroke-width="1.6"/><polygon points="83.0,516.0 87.6,527.0 78.4,527.0" fill="#333"/>
+<line x1="246" y1="544" x2="246" y2="516" stroke="#333" stroke-width="1.6"/><polygon points="246.0,516.0 250.6,527.0 241.4,527.0" fill="#333"/>
+<line x1="374" y1="544" x2="374" y2="516" stroke="#333" stroke-width="1.6"/><polygon points="374.0,516.0 378.6,527.0 369.4,527.0" fill="#333"/>
+<line x1="502" y1="544" x2="502" y2="516" stroke="#333" stroke-width="1.6"/><polygon points="502.0,516.0 506.6,527.0 497.4,527.0" fill="#333"/>
+<rect x="42" y="408" width="20" height="20" rx="4" ry="4" fill="#C7A6EA" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="65" y="408" width="20" height="20" rx="4" ry="4" fill="#C7A6EA" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="96" y="408" width="20" height="20" rx="4" ry="4" fill="#9DB6F2" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="119" y="408" width="20" height="20" rx="4" ry="4" fill="#9DB6F2" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="150" y="408" width="20" height="20" rx="4" ry="4" fill="#F7C48C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="181" y="408" width="20" height="20" rx="4" ry="4" fill="#EF8B8B" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="212" y="408" width="20" height="20" rx="4" ry="4" fill="#9DB6F2" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="235" y="408" width="20" height="20" rx="4" ry="4" fill="#9DB6F2" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="266" y="408" width="20" height="20" rx="4" ry="4" fill="#F7C48C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="297" y="408" width="20" height="20" rx="4" ry="4" fill="#EF8B8B" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="328" y="408" width="20" height="20" rx="4" ry="4" fill="#9DB6F2" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="351" y="408" width="20" height="20" rx="4" ry="4" fill="#9DB6F2" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="382" y="408" width="20" height="20" rx="4" ry="4" fill="#F7C48C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="413" y="408" width="20" height="20" rx="4" ry="4" fill="#EF8B8B" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<line x1="63.5" y1="464" x2="63.5" y2="430" stroke="#333" stroke-width="1.6"/><polygon points="63.5,430.0 68.1,441.0 58.9,441.0" fill="#333"/>
+<line x1="117.5" y1="464" x2="117.5" y2="430" stroke="#333" stroke-width="1.6"/><polygon points="117.5,430.0 122.1,441.0 112.9,441.0" fill="#333"/>
+<line x1="233.5" y1="464" x2="233.5" y2="430" stroke="#333" stroke-width="1.6"/><polygon points="233.5,430.0 238.1,441.0 228.9,441.0" fill="#333"/>
+<line x1="349.5" y1="464" x2="349.5" y2="430" stroke="#333" stroke-width="1.6"/><polygon points="349.5,430.0 354.1,441.0 344.9,441.0" fill="#333"/>
+<rect x="30" y="290" width="560" height="60" rx="12" ry="12" fill="#FCEBD8" stroke="#777" stroke-width="1.6" fill-opacity="1"/>
+<text x="310.0" y="326.65" font-family="DejaVu Sans" font-size="27.55" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">Thinker</text>
+<g transform="translate(575,305) scale(0.8)"><path d="M0,-11 C5,-5 9,-1 7,5 C6,9 3,11 0,11 C-4,11 -7,8 -7,4 C-7,0 -4,-2 -3,-6 C-1,-3 0,-1 1,1 C3,-2 2,-6 0,-11 Z" fill="#F26B21"/><path d="M0,3 C2,5 3,7 2,9 C1,10 -1,10 -2,9 C-3,7 -2,5 0,3 Z" fill="#FFD24A"/></g>
+<line x1="240" y1="406" x2="240" y2="352" stroke="#333" stroke-width="1.6"/><polygon points="240.0,352.0 244.6,363.0 235.4,363.0" fill="#333"/>
+<rect x="150" y="234" width="20" height="20" rx="4" ry="4" fill="#F7C48C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="181" y="234" width="20" height="20" rx="4" ry="4" fill="#EF8B8B" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="266" y="234" width="20" height="20" rx="4" ry="4" fill="#F7C48C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="297" y="234" width="20" height="20" rx="4" ry="4" fill="#EF8B8B" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="382" y="234" width="20" height="20" rx="4" ry="4" fill="#F7C48C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="413" y="234" width="20" height="20" rx="4" ry="4" fill="#EF8B8B" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<line x1="288" y1="288" x2="288" y2="256" stroke="#333" stroke-width="1.6"/><polygon points="288.0,256.0 292.6,267.0 283.4,267.0" fill="#333"/>
+<rect x="462" y="378" width="128" height="60" rx="8" ry="8" fill="#E6F5F2" stroke="#4E9C93" stroke-width="1.5" fill-opacity="1"/>
+<text x="526.0" y="404" font-family="DejaVu Sans" font-size="18.125" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">Frame</text>
+<text x="526.0" y="427" font-family="DejaVu Sans" font-size="18.125" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">features</text>
+<line x1="526" y1="464" x2="526" y2="440" stroke="#333" stroke-width="1.6"/><polygon points="526.0,440.0 530.6,451.0 521.4,451.0" fill="#333"/>
+<line x1="526" y1="352" x2="526" y2="376" stroke="#333" stroke-width="1.6"/><polygon points="526.0,376.0 521.4,365.0 530.6,365.0" fill="#333"/>
+<text x="518" y="459" font-family="DejaVu Sans" font-size="13.775" text-anchor="end" font-weight="normal" font-style="normal" fill="#444" xml:space="preserve">encoder output</text>
+<text x="518" y="370" font-family="DejaVu Sans" font-size="15.225" text-anchor="end" font-weight="normal" font-style="normal" fill="#444" xml:space="preserve">layer 14</text>
+<rect x="652" y="290" width="728" height="60" rx="12" ry="12" fill="#FFF4C9" stroke="#777" stroke-width="1.6" fill-opacity="1"/>
+<text x="1016.0" y="326.65" font-family="DejaVu Sans" font-size="27.55" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">Talker</text>
+<g transform="translate(1365,305) scale(0.8)"><path d="M0,-11 C5,-5 9,-1 7,5 C6,9 3,11 0,11 C-4,11 -7,8 -7,4 C-7,0 -4,-2 -3,-6 C-1,-3 0,-1 1,1 C3,-2 2,-6 0,-11 Z" fill="#F26B21"/><path d="M0,3 C2,5 3,7 2,9 C1,10 -1,10 -2,9 C-3,7 -2,5 0,3 Z" fill="#FFD24A"/></g>
+<line x1="668" y1="550.0880557003773" x2="668" y2="569.9119442996227" stroke="#333" stroke-width="2"/>
+<line x1="672" y1="552.6144536398987" x2="672" y2="567.3855463601013" stroke="#333" stroke-width="2"/>
+<line x1="676" y1="557.520650970658" x2="676" y2="562.479349029342" stroke="#333" stroke-width="2"/>
+<line x1="680" y1="556.9167673156236" x2="680" y2="563.0832326843764" stroke="#333" stroke-width="2"/>
+<line x1="684" y1="552.3843339841003" x2="684" y2="567.6156660158997" stroke="#333" stroke-width="2"/>
+<line x1="688" y1="552.5496449670586" x2="688" y2="567.4503550329414" stroke="#333" stroke-width="2"/>
+<line x1="692" y1="555.7738119679275" x2="692" y2="564.2261880320725" stroke="#333" stroke-width="2"/>
+<line x1="696" y1="548.1491692436857" x2="696" y2="571.8508307563143" stroke="#333" stroke-width="2"/>
+<line x1="700" y1="549.0631105488003" x2="700" y2="570.9368894511997" stroke="#333" stroke-width="2"/>
+<line x1="704" y1="556.3654373095122" x2="704" y2="563.6345626904878" stroke="#333" stroke-width="2"/>
+<line x1="708" y1="555.4676224091206" x2="708" y2="564.5323775908794" stroke="#333" stroke-width="2"/>
+<line x1="712" y1="557.9043080041157" x2="712" y2="562.0956919958843" stroke="#333" stroke-width="2"/>
+<line x1="716" y1="555.6641952127927" x2="716" y2="564.3358047872073" stroke="#333" stroke-width="2"/>
+<line x1="734" y1="549.7365063060674" x2="734" y2="570.2634936939326" stroke="#333" stroke-width="2"/>
+<line x1="738" y1="556.5064051009235" x2="738" y2="563.4935948990765" stroke="#333" stroke-width="2"/>
+<line x1="742" y1="550.646196497975" x2="742" y2="569.353803502025" stroke="#333" stroke-width="2"/>
+<line x1="746" y1="548.9501976077537" x2="746" y2="571.0498023922463" stroke="#333" stroke-width="2"/>
+<line x1="750" y1="554.5981281769907" x2="750" y2="565.4018718230093" stroke="#333" stroke-width="2"/>
+<line x1="754" y1="557.2545073038489" x2="754" y2="562.7454926961511" stroke="#333" stroke-width="2"/>
+<line x1="758" y1="556.6363492558849" x2="758" y2="563.3636507441151" stroke="#333" stroke-width="2"/>
+<line x1="762" y1="553.466262431909" x2="762" y2="566.533737568091" stroke="#333" stroke-width="2"/>
+<line x1="766" y1="556.9928598301636" x2="766" y2="563.0071401698364" stroke="#333" stroke-width="2"/>
+<line x1="770" y1="550.7187228811957" x2="770" y2="569.2812771188043" stroke="#333" stroke-width="2"/>
+<line x1="774" y1="547.0718283482527" x2="774" y2="572.9281716517473" stroke="#333" stroke-width="2"/>
+<line x1="778" y1="552.6265929739783" x2="778" y2="567.3734070260217" stroke="#333" stroke-width="2"/>
+<line x1="782" y1="555.4928560917009" x2="782" y2="564.5071439082991" stroke="#333" stroke-width="2"/>
+<line x1="728" y1="543" x2="728" y2="577" stroke="#999" stroke-width="1.6" stroke-dasharray="4,3"/>
+<line x1="800" y1="558.0118232178658" x2="800" y2="561.9881767821342" stroke="#333" stroke-width="2"/>
+<line x1="804" y1="555.6842140672744" x2="804" y2="564.3157859327256" stroke="#333" stroke-width="2"/>
+<line x1="808" y1="551.4212929694917" x2="808" y2="568.5787070305083" stroke="#333" stroke-width="2"/>
+<line x1="812" y1="553.6571931803452" x2="812" y2="566.3428068196548" stroke="#333" stroke-width="2"/>
+<line x1="816" y1="553.6439446954165" x2="816" y2="566.3560553045835" stroke="#333" stroke-width="2"/>
+<line x1="820" y1="547.5593084441755" x2="820" y2="572.4406915558245" stroke="#333" stroke-width="2"/>
+<line x1="824" y1="550.602770854143" x2="824" y2="569.397229145857" stroke="#333" stroke-width="2"/>
+<line x1="828" y1="557.8876556527395" x2="828" y2="562.1123443472605" stroke="#333" stroke-width="2"/>
+<line x1="832" y1="555.8300603317593" x2="832" y2="564.1699396682407" stroke="#333" stroke-width="2"/>
+<line x1="836" y1="556.9136062703536" x2="836" y2="563.0863937296464" stroke="#333" stroke-width="2"/>
+<line x1="840" y1="555.7766851070054" x2="840" y2="564.2233148929946" stroke="#333" stroke-width="2"/>
+<line x1="844" y1="554.5766013446091" x2="844" y2="565.4233986553909" stroke="#333" stroke-width="2"/>
+<line x1="848" y1="547.9811820819045" x2="848" y2="572.0188179180955" stroke="#333" stroke-width="2"/>
+<line x1="794" y1="543" x2="794" y2="577" stroke="#999" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="760" y="592" font-family="DejaVu Sans" font-size="20.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">Mixture (chunks)</text>
+<rect x="640" y="466" width="240" height="48" rx="12" ry="12" fill="#ECECEC" stroke="#777" stroke-width="1.6" fill-opacity="1"/>
+<text x="760.0" y="495.6" font-family="DejaVu Sans" font-size="23.2" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">Codec Encoder</text>
+<text x="867" y="482.25" font-family="DejaVu Sans" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3A9AD9" xml:space="preserve">❄</text>
+<line x1="760" y1="544" x2="760" y2="516" stroke="#333" stroke-width="1.6"/><polygon points="760.0,516.0 764.6,527.0 755.4,527.0" fill="#333"/>
+<rect x="690" y="424" width="20" height="20" rx="4" ry="4" fill="#8CCB8C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="720" y="424" width="20" height="20" rx="4" ry="4" fill="#8CCB8C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="750" y="424" width="20" height="20" rx="4" ry="4" fill="#8CCB8C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="780" y="424" width="20" height="20" rx="4" ry="4" fill="#8CCB8C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="810" y="424" width="20" height="20" rx="4" ry="4" fill="#8CCB8C" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<line x1="760" y1="464" x2="760" y2="446" stroke="#333" stroke-width="1.6"/><polygon points="760.0,446.0 764.6,457.0 755.4,457.0" fill="#333"/>
+<circle cx="760" cy="382" r="15" fill="#FFF4C9" stroke="#B8962E" stroke-width="1.8"/>
+<line x1="751.75" y1="382" x2="768.25" y2="382" stroke="#7A5E10" stroke-width="2.4"/>
+<line x1="760" y1="373.75" x2="760" y2="390.25" stroke="#7A5E10" stroke-width="2.4"/>
+<line x1="760" y1="422" x2="760" y2="399" stroke="#333" stroke-width="1.6"/><polygon points="760.0,399.0 764.6,410.0 755.4,410.0" fill="#333"/>
+<line x1="760" y1="365" x2="760" y2="352" stroke="#333" stroke-width="1.6"/><polygon points="760.0,352.0 764.6,363.0 755.4,363.0" fill="#333"/>
+<path d="M 590 408 L 716 408 L 747 391" stroke="#333" stroke-width="1.6" fill="none"/><polygon points="747.0,391.0 739.6,400.3 735.1,392.3" fill="#333"/>
+<text x="650" y="400" font-family="DejaVu Sans" font-size="21.75" text-anchor="middle" fill="#222"><tspan font-style="italic">F</tspan><tspan dy="6.5" font-size="15.7">k</tspan></text>
+<path d="M 392 232 L 392 198 L 628 198 L 628 366 L 745 377" stroke="#333" stroke-width="1.6" fill="none"/><polygon points="745.0,377.0 733.6,380.6 734.5,371.4" fill="#333"/>
+<text x="604" y="250" font-family="DejaVu Sans" font-size="21.75" text-anchor="start" fill="#222"><tspan font-style="italic">u</tspan><tspan dy="6.5" font-size="15.7">k</tspan></text>
+<line x1="1180" y1="556.2061609722764" x2="1180" y2="563.7938390277236" stroke="#333" stroke-width="2"/>
+<line x1="1184" y1="549.5544757245243" x2="1184" y2="570.4455242754757" stroke="#333" stroke-width="2"/>
+<line x1="1188" y1="548.7644532297938" x2="1188" y2="571.2355467702062" stroke="#333" stroke-width="2"/>
+<line x1="1192" y1="556.5057080612422" x2="1192" y2="563.4942919387578" stroke="#333" stroke-width="2"/>
+<line x1="1196" y1="551.4143499607112" x2="1196" y2="568.5856500392888" stroke="#333" stroke-width="2"/>
+<line x1="1200" y1="551.0297291934061" x2="1200" y2="568.9702708065939" stroke="#333" stroke-width="2"/>
+<line x1="1204" y1="556.1266418042303" x2="1204" y2="563.8733581957697" stroke="#333" stroke-width="2"/>
+<line x1="1208" y1="557.8834212320406" x2="1208" y2="562.1165787679594" stroke="#333" stroke-width="2"/>
+<line x1="1212" y1="553.8386821321172" x2="1212" y2="566.1613178678828" stroke="#333" stroke-width="2"/>
+<line x1="1216" y1="551.3525024932892" x2="1216" y2="568.6474975067108" stroke="#333" stroke-width="2"/>
+<line x1="1220" y1="556.7900690163807" x2="1220" y2="563.2099309836193" stroke="#333" stroke-width="2"/>
+<line x1="1224" y1="550.3233316409932" x2="1224" y2="569.6766683590068" stroke="#333" stroke-width="2"/>
+<line x1="1228" y1="547.6447001937559" x2="1228" y2="572.3552998062441" stroke="#333" stroke-width="2"/>
+<line x1="1232" y1="553.5060385514528" x2="1232" y2="566.4939614485472" stroke="#333" stroke-width="2"/>
+<line x1="1236" y1="556.3050478294796" x2="1236" y2="563.6949521705204" stroke="#333" stroke-width="2"/>
+<line x1="1240" y1="556.6652675999992" x2="1240" y2="563.3347324000008" stroke="#333" stroke-width="2"/>
+<text x="1213" y="592" font-family="DejaVu Sans" font-size="20.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">Enrollment</text>
+<rect x="990" y="466" width="206" height="48" rx="12" ry="12" fill="#ECECEC" stroke="#777" stroke-width="1.6" fill-opacity="1"/>
+<text x="1093.0" y="495.25" font-family="DejaVu Sans" font-size="21.75" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">Speaker Encoder</text>
+<text x="1183" y="482.25" font-family="DejaVu Sans" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3A9AD9" xml:space="preserve">❄</text>
+<rect x="1210" y="466" width="170" height="48" rx="12" ry="12" fill="#ECECEC" stroke="#777" stroke-width="1.6" fill-opacity="1"/>
+<text x="1295.0" y="495.25" font-family="DejaVu Sans" font-size="21.75" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">Codec Encoder</text>
+<text x="1367" y="482.25" font-family="DejaVu Sans" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3A9AD9" xml:space="preserve">❄</text>
+<path d="M 1213 544 L 1213 530 L 1093 530 L 1093 516" stroke="#333" stroke-width="1.6" fill="none"/><polygon points="1093.0,516.0 1097.6,527.0 1088.4,527.0" fill="#333"/>
+<path d="M 1213 530 L 1295 530 L 1295 516" stroke="#333" stroke-width="1.6" fill="none"/><polygon points="1295.0,516.0 1299.6,527.0 1290.4,527.0" fill="#333"/>
+<rect x="1082" y="410" width="22" height="22" rx="4" ry="4" fill="#F3A5C6" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="1261" y="414" width="20" height="20" rx="4" ry="4" fill="#D3EBD3" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="1285" y="414" width="20" height="20" rx="4" ry="4" fill="#D3EBD3" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<rect x="1309" y="414" width="20" height="20" rx="4" ry="4" fill="#D3EBD3" stroke="#555" stroke-width="1.1" fill-opacity="1"/>
+<line x1="1093" y1="464" x2="1093" y2="434" stroke="#333" stroke-width="1.6"/><polygon points="1093.0,434.0 1097.6,445.0 1088.4,445.0" fill="#333"/>
+<line x1="1295" y1="464" x2="1295" y2="436" stroke="#333" stroke-width="1.6"/><polygon points="1295.0,436.0 1299.6,447.0 1290.4,447.0" fill="#333"/>
+<line x1="1093" y1="408" x2="1093" y2="352" stroke="#333" stroke-width="1.6"/><polygon points="1093.0,352.0 1097.6,363.0 1088.4,363.0" fill="#333"/>
+<line x1="1295" y1="412" x2="1295" y2="352" stroke="#333" stroke-width="1.6"/><polygon points="1295.0,352.0 1299.6,363.0 1290.4,363.0" fill="#333"/>
+<rect x="780" y="196" width="210" height="50" rx="12" ry="12" fill="#FFF4C9" stroke="#777" stroke-width="1.6" fill-opacity="1"/>
+<text x="885.0" y="227.3" font-family="DejaVu Sans" font-size="26.099999999999998" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">MTP</text>
+<g transform="translate(975,211) scale(0.8)"><path d="M0,-11 C5,-5 9,-1 7,5 C6,9 3,11 0,11 C-4,11 -7,8 -7,4 C-7,0 -4,-2 -3,-6 C-1,-3 0,-1 1,1 C3,-2 2,-6 0,-11 Z" fill="#F26B21"/><path d="M0,3 C2,5 3,7 2,9 C1,10 -1,10 -2,9 C-3,7 -2,5 0,3 Z" fill="#FFD24A"/></g>
+<line x1="885" y1="288" x2="885" y2="248" stroke="#333" stroke-width="1.6"/><polygon points="885.0,248.0 889.6,259.0 880.4,259.0" fill="#333"/>
+<rect x="820" y="112.0" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="820" y="121.92" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="820" y="131.84" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="850" y="112.0" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="850" y="121.92" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="850" y="131.84" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="880" y="112.0" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="880" y="121.92" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="880" y="131.84" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="910" y="112.0" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="910" y="121.92" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="910" y="131.84" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="940" y="112.0" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="940" y="121.92" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<rect x="940" y="131.84" width="16" height="9.92" rx="2" ry="2" fill="#2F9A5C" stroke="#555" stroke-width="0.9" fill-opacity="1"/>
+<line x1="885" y1="194" x2="885" y2="154" stroke="#333" stroke-width="1.6"/><polygon points="885.0,154.0 889.6,165.0 880.4,165.0" fill="#333"/>
+<rect x="1080" y="108" width="180" height="48" rx="12" ry="12" fill="#ECECEC" stroke="#777" stroke-width="1.6" fill-opacity="1"/>
+<text x="1170.0" y="137.25" font-family="DejaVu Sans" font-size="21.75" text-anchor="middle" font-weight="bold" font-style="normal" fill="#222" xml:space="preserve">Codec Decoder</text>
+<text x="1247" y="124.25" font-family="DejaVu Sans" font-size="15" text-anchor="middle" font-weight="normal" font-style="normal" fill="#3A9AD9" xml:space="preserve">❄</text>
+<text x="976" y="132" font-family="DejaVu Sans" font-size="21.75" text-anchor="start" fill="#222"><tspan font-style="italic">â</tspan><tspan dy="6.5" font-size="15.7">k</tspan></text>
+<path d="M 1004 132 L 1078 132" stroke="#333" stroke-width="1.6" fill="none"/><polygon points="1078.0,132.0 1067.0,136.6 1067.0,127.4" fill="#333"/>
+<line x1="1290" y1="119.94057260376155" x2="1290" y2="144.05942739623845" stroke="#333" stroke-width="2"/>
+<line x1="1294" y1="129.22072610814791" x2="1294" y2="134.77927389185209" stroke="#333" stroke-width="2"/>
+<line x1="1298" y1="120.9695941739879" x2="1298" y2="143.0304058260121" stroke="#333" stroke-width="2"/>
+<line x1="1302" y1="121.0014211152214" x2="1302" y2="142.9985788847786" stroke="#333" stroke-width="2"/>
+<line x1="1306" y1="127.42584369321122" x2="1306" y2="136.57415630678878" stroke="#333" stroke-width="2"/>
+<line x1="1310" y1="129.57873430938616" x2="1310" y2="134.42126569061384" stroke="#333" stroke-width="2"/>
+<line x1="1314" y1="125.671524172338" x2="1314" y2="138.328475827662" stroke="#333" stroke-width="2"/>
+<line x1="1318" y1="123.13849526880122" x2="1318" y2="140.86150473119878" stroke="#333" stroke-width="2"/>
+<line x1="1322" y1="129.47187694261876" x2="1322" y2="134.52812305738124" stroke="#333" stroke-width="2"/>
+<line x1="1326" y1="120.03713742057133" x2="1326" y2="143.96286257942867" stroke="#333" stroke-width="2"/>
+<line x1="1330" y1="117.64139509299378" x2="1330" y2="146.35860490700622" stroke="#333" stroke-width="2"/>
+<line x1="1334" y1="125.07080448699845" x2="1334" y2="138.92919551300156" stroke="#333" stroke-width="2"/>
+<line x1="1338" y1="126.79278804537884" x2="1338" y2="137.20721195462116" stroke="#333" stroke-width="2"/>
+<line x1="1342" y1="127.10865337921676" x2="1342" y2="136.89134662078325" stroke="#333" stroke-width="2"/>
+<line x1="1346" y1="128.1962422358267" x2="1346" y2="135.8037577641733" stroke="#333" stroke-width="2"/>
+<line x1="1350" y1="129.699092039867" x2="1350" y2="134.300907960133" stroke="#333" stroke-width="2"/>
+<line x1="1354" y1="122.00583551059674" x2="1354" y2="141.99416448940326" stroke="#333" stroke-width="2"/>
+<line x1="1358" y1="117.88702403457137" x2="1358" y2="146.11297596542863" stroke="#333" stroke-width="2"/>
+<line x1="1362" y1="124.22078318139671" x2="1362" y2="139.7792168186033" stroke="#333" stroke-width="2"/>
+<line x1="1366" y1="124.71470496527292" x2="1366" y2="139.28529503472708" stroke="#333" stroke-width="2"/>
+<line x1="1370" y1="121.12136090677714" x2="1370" y2="142.87863909322286" stroke="#333" stroke-width="2"/>
+<line x1="1374" y1="125.92136309931405" x2="1374" y2="138.07863690068595" stroke="#333" stroke-width="2"/>
+<path d="M 1262 132 L 1286 132" stroke="#333" stroke-width="1.6" fill="none"/><polygon points="1286.0,132.0 1275.0,136.6 1275.0,127.4" fill="#333"/>
+<text x="1334" y="172" font-family="DejaVu Sans" font-size="20.3" text-anchor="middle" font-weight="normal" font-style="normal" fill="#222" xml:space="preserve">Target speech</text>
+</svg>
